@@ -1,6 +1,17 @@
-#[cfg(test)]
-mod hackerrank;
+fn add(a: i32, b: i32) -> i32 {
+    a + b
+}
 
 fn main() {
-    println!("We learn Rust!");
+    println!("{}", add(2, 3));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_add() {
+        assert_eq!(add(2, 3), 5);
+    }
 }
